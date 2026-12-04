@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abu Sayed</h1>
-<h3 align="center">💻 Exploring AI/ML | React • Django • Python</h3>
+<h3 align="center">💻 Exploring AI/ML | Python • React • Django </h3>
 
 <p align="center">
   <a href="https://abu-sayed-portfoliov1.vercel.app/">
